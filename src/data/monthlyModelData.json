@@ -2,21 +2,21 @@
   "metadata": {
     "lastUpdated": "2026-12-15",
     "currentVnIndex": 1659.18,
-    "prevMonthClose": 1689.0,
+    "prevMonthClose": 1689,
     "modelVersion": "Hybrid Ridge-GARCH(1,1) v3.0"
   },
   "currentCycle": {
     "month": "2026-12",
     "stage": "MID_MONTH_REVISION",
-    "targetPoint": 1695.0,
+    "targetPoint": 1695,
     "expectedReturnPct": 0.36,
     "range68": [
-      1645.0,
-      1745.0
+      1645,
+      1745
     ],
     "range95": [
-      1595.0,
-      1795.0
+      1595,
+      1795
     ],
     "shockMonitor": [
       {
@@ -37,56 +37,56 @@
   "modelCoefficients": {
     "usdvndShock": -28.5,
     "dxyShock": -14.2,
-    "us10yShock": -35.0,
-    "liquidityBoost": 18.0
+    "us10yShock": -35,
+    "liquidityBoost": 18
   },
   "trajectory": [
     {
       "month": "2026-07",
-      "actual": 1245.0,
-      "predicted": 1250.0,
+      "actual": 1245,
+      "predicted": 1250,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-08",
-      "actual": 1280.0,
-      "predicted": 1272.0,
+      "actual": 1280,
+      "predicted": 1272,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-09",
       "actual": 1624.5,
-      "predicted": 1285.0,
+      "predicted": 1285,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-10",
-      "actual": 1652.0,
-      "predicted": 1275.0,
+      "actual": 1652,
+      "predicted": 1275,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-11",
-      "actual": 1689.0,
-      "predicted": 1295.0,
+      "actual": 1689,
+      "predicted": 1295,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-12",
       "actual": 1659.18,
-      "predicted": 1695.0,
+      "predicted": 1695,
       "band68": [
-        1645.0,
-        1745.0
+        1645,
+        1745
       ],
       "band95": [
-        1595.0,
-        1795.0
+        1595,
+        1795
       ]
     }
   ],
@@ -116,7 +116,7 @@
   "liveTrackRecord": [
     {
       "month": "2026-09",
-      "initialTarget": 1618.0,
+      "initialTarget": 1618,
       "midRevision": "Không đổi",
       "actualClose": 1624.5,
       "errorPct": "+0.4%",
@@ -124,9 +124,9 @@
     },
     {
       "month": "2026-10",
-      "initialTarget": 1676.8,
-      "midRevision": "Hạ về 1660.3 (DXY > 1.6σ)",
-      "actualClose": 1652.0,
+      "initialTarget": 1676,
+      "midRevision": "Hạ về 1660.0 (DXY > 1.6σ)",
+      "actualClose": 1652,
       "errorPct": "-0.5%",
       "status": "Đúng xu hướng"
     },
@@ -134,7 +134,7 @@
       "month": "2026-11",
       "initialTarget": 1675.5,
       "midRevision": "Không đổi",
-      "actualClose": 1689.0,
+      "actualClose": 1689,
       "errorPct": "+0.8%",
       "status": "Đạt mục tiêu"
     }
