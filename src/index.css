@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { color-scheme: dark; }
+body { @apply bg-ink text-paper font-sans antialiased; font-variant-numeric: tabular-nums; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+
+input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 3px; background: #26303b; border-radius: 2px; outline: none; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 16px; height: 16px; border-radius: 50%; background: #d8b46a; border: 2px solid #0e1318; cursor: pointer; }
+input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #d8b46a; border: 2px solid #0e1318; cursor: pointer; }
+input[type="range"]:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid #d8b46a; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

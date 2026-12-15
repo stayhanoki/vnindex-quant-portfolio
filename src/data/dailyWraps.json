@@ -1,0 +1,21 @@
+[
+  {
+    "date": "2026-12-15",
+    "vnindexClose": 1659.18,
+    "changePoints": -4.27,
+    "changePercent": -0.26,
+    "volumeRatioMA20": 88.5,
+    "usdvnd": 25420,
+    "modelComparison": {
+      "monthlyTarget": 1695.0,
+      "range95": [
+        1595.0,
+        1795.0
+      ],
+      "positionPercent": 32.1,
+      "distanceToTarget": 35.8
+    },
+    "autoSummary": "VN-Index đóng cửa tại 1659.18 điểm (-4.27 điểm / -0.26%), thanh khoản thấp hơn MA20. Chỉ số hiện cách mục tiêu mô hình tháng 35.8 điểm.",
+    "analystTakeaway": "Áp lực bán ròng nhẹ từ khối ngoại khiến chỉ số rung lắc nhưng thanh khoản thấp cho thấy chưa có dấu hiệu bán tháo. Giữ nguyên kịch bản tích lũy đầu tháng."
+  }
+]

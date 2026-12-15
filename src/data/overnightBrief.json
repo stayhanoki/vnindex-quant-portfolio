@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-15 22:30",
+  "readingTime": "2 phút đọc",
+  "headline": "Chuyển động Đêm: S&P 500 (-1.15%), US10Y (4.86%) & Kịch bản VN-Index Sáng Mai",
+  "marketMetrics": {
+    "sp500": { "name": "S&P 500", "price": 6984.58, "change": -81.25, "pctChange": -1.15 },
+    "nasdaq": { "name": "Nasdaq", "price": 23308.75, "change": -278.4, "pctChange": -1.18 },
+    "us10y": { "name": "US10Y (%)", "price": 4.86, "change": 0.05, "pctChange": 1.04 },
+    "dxy": { "name": "DXY", "price": 107.85, "change": 0.32, "pctChange": 0.30 },
+    "brent": { "name": "Dầu Brent", "price": 84.95, "change": 0.45, "pctChange": 0.53 }
+  },
+  "rawHeadlines": [
+    {
+      "title": "Tech and bank stocks lead Wall Street lower as Treasury yields stay elevated near 4.86%",
+      "source": "Reuters",
+      "url": "https://reuters.com"
+    }
+  ],
+  "articleSections": {
+    "globalPulse": "Phố Wall chịu áp lực điều chỉnh trên diện rộng (S&P 500 -1.15%, Nasdaq -1.18%) khi dòng tiền chốt lời nhóm bán dẫn và ngân hàng. Dầu Brent giữ sắc xanh nhẹ quanh 84.95 USD/thùng.",
+    "vietnamImpact": "Lợi suất US10Y neo cao ở 4.86% cùng DXY quanh 107.85 tiếp tục tạo áp lực nhẹ lên khối ngoại. Nhóm vốn hóa lớn VN30 có thể rung lắc đầu phiên sáng.",
+    "quantModelCheck": "Biến động tỷ giá và DXY nửa đầu tháng 12 vẫn nằm trong vùng kiểm soát của kịch bản cơ sở (chưa chạm ngưỡng sốc 1.5σ).",
+    "analystActionPlan": "VN-Index có thể mở cửa giảm nhẹ theo quán tính quốc tế; ưu tiên quan sát lực cầu tại vùng hỗ trợ đầu tháng, hạn chế mua đuổi giá xanh đầu phiên."
+  }
+}

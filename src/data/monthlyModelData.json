@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-12-15",
+    "currentVnIndex": 1659.18,
+    "prevMonthClose": 1689.0,
+    "modelVersion": "Hybrid Ridge-GARCH(1,1) v3.0"
+  },
+  "currentCycle": {
+    "month": "2026-12",
+    "stage": "MID_MONTH_REVISION",
+    "targetPoint": 1695.0,
+    "expectedReturnPct": 0.36,
+    "range68": [
+      1645.0,
+      1745.0
+    ],
+    "range95": [
+      1595.0,
+      1795.0
+    ],
+    "shockMonitor": [
+      {
+        "indicator": "Tỷ giá USD/VND (MTD)",
+        "value": "+0.45%",
+        "zScore": 0.82,
+        "alert": false
+      },
+      {
+        "indicator": "Chỉ số DXY (MTD)",
+        "value": "+0.60%",
+        "zScore": 0.95,
+        "alert": false
+      }
+    ],
+    "shockTriggered": false
+  },
+  "modelCoefficients": {
+    "usdvndShock": -28.5,
+    "dxyShock": -14.2,
+    "us10yShock": -35.0,
+    "liquidityBoost": 18.0
+  },
+  "trajectory": [
+    {
+      "month": "2026-07",
+      "actual": 1245.0,
+      "predicted": 1250.0,
+      "band68": null,
+      "band95": null
+    },
+    {
+      "month": "2026-08",
+      "actual": 1280.0,
+      "predicted": 1272.0,
+      "band68": null,
+      "band95": null
+    },
+    {
+      "month": "2026-09",
+      "actual": 1288.0,
+      "predicted": 1285.0,
+      "band68": null,
+      "band95": null
+    },
+    {
+      "month": "2026-10",
+      "actual": 1266.0,
+      "predicted": 1275.0,
+      "band68": null,
+      "band95": null
+    },
+    {
+      "month": "2026-11",
+      "actual": 1305.0,
+      "predicted": 1295.0,
+      "band68": null,
+      "band95": null
+    },
+    {
+      "month": "2026-12",
+      "actual": 1659.18,
+      "predicted": 1695.0,
+      "band68": [
+        1645.0,
+        1745.0
+      ],
+      "band95": [
+        1595.0,
+        1795.0
+      ]
+    }
+  ],
+  "shapAttribution": [
+    {
+      "feature": "Động lượng VN-Index (t-1)",
+      "impact": 24.5
+    },
+    {
+      "feature": "Thanh khoản & Tín dụng",
+      "impact": 18.2
+    },
+    {
+      "feature": "Biến động Tỷ giá USD/VND (t-1)",
+      "impact": -8.4
+    },
+    {
+      "feature": "Thay đổi Lợi suất US10Y (t-1)",
+      "impact": -6.3
+    }
+  ],
+  "analystCommentary": {
+    "initialThesis": "Kịch bản cơ sở đầu tháng duy trì trạng thái tích lũy hướng lên vùng 1,345 điểm khi định giá P/E hấp dẫn và tăng trưởng tín dụng cuối năm cải thiện.",
+    "midMonthAdjustment": "Nửa đầu tháng 12 chưa ghi nhận biến số vĩ mô nào vượt ngưỡng cảnh báo sốc 1.5σ; quỹ đạo dự báo cơ sở được giữ nguyên.",
+    "postMortemNote": "Đang theo dõi diễn biến chốt phiên cuối tháng."
+  },
+  "liveTrackRecord": [
+    {
+      "month": "2026-09",
+      "initialTarget": 1285,
+      "midRevision": "Không đổi",
+      "actualClose": 1288,
+      "errorPct": "+0.2%",
+      "status": "Đạt mục tiêu"
+    },
+    {
+      "month": "2026-10",
+      "initialTarget": 1310,
+      "midRevision": "Hạ về 1275 (DXY > 1.6σ)",
+      "actualClose": 1266,
+      "errorPct": "-0.7%",
+      "status": "Đúng xu hướng"
+    },
+    {
+      "month": "2026-11",
+      "initialTarget": 1295,
+      "midRevision": "Không đổi",
+      "actualClose": 1305,
+      "errorPct": "+0.8%",
+      "status": "Đạt mục tiêu"
+    }
+  ]
+}
