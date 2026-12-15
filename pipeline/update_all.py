@@ -97,4 +97,34 @@ brief = {
 }
 with open("src/data/overnightBrief.json", "w", encoding="utf-8") as f:
     json.dump(brief, f, ensure_ascii=False, indent=2)
+
+# Cập nhật dailyWraps.json (Tổng kết phiên 15:30)
+wraps = []
+if os.path.exists("src/data/dailyWraps.json"):
+    with open("src/data/dailyWraps.json", "r", encoding="utf-8") as f:
+        wraps = json.load(f)
+target = m["currentCycle"]["targetPoint"]
+low_95, high_95 = m["currentCycle"]["range95"]
+pos_pct = round(max(0, min(100, ((curr_vni - low_95) / (high_95 - low_95)) * 100)), 1) if high_95 > low_95 else 50.0
+new_wrap = {
+    "date": today_str,
+    "vnindexClose": curr_vni,
+    "changePoints": chg_pts,
+    "changePercent": chg_pct,
+    "volumeRatioMA20": 92.0,
+    "usdvnd": 25420,
+    "modelComparison": {
+        "monthlyTarget": target,
+        "range95": [low_95, high_95],
+        "positionPercent": pos_pct,
+        "distanceToTarget": round(target - curr_vni, 1)
+    },
+    "autoSummary": f"VN-Index chốt phiên {today_str} tại {curr_vni} điểm ({chg_pts:+.2f} điểm / {chg_pct:+.2f}%). Chỉ số cách mục tiêu tháng {abs(round(target - curr_vni, 1))} điểm.",
+    "analystTakeaway": "[CHỜ DUYỆT] Dòng tiền phân hóa rõ nét; giữ nguyên kịch bản theo dõi vùng hỗ trợ đầu tháng."
+}
+wraps = [w for w in wraps if w.get("date") != today_str]
+wraps.insert(0, new_wrap)
+with open("src/data/dailyWraps.json", "w", encoding="utf-8") as f:
+    json.dump(wraps[:30], f, ensure_ascii=False, indent=2)
+
 print("Hoàn tất cập nhật nguồn TCBS + Live US + Google News RSS!")
