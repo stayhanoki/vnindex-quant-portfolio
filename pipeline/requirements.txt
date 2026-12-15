@@ -1,9 +1,7 @@
-numpy>=1.26
-pandas>=2.1
-scipy>=1.11
-scikit-learn>=1.4
-arch>=7.0
-shap>=0.45
-# Optional live data (engine falls back to sample data per series). FRED is called via plain HTTPS: set FRED_API_KEY.
-vnstock>=3.0
-
+yfinance
+pandas
+numpy
+scikit-learn
+arch
+shap
+requests

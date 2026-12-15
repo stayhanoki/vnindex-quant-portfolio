@@ -1,0 +1,26 @@
+name: Quant Research Desk Automation
+on:
+  schedule:
+    - cron: '30 8 * * 1-5'
+    - cron: '30 15 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r pipeline/requirements.txt
+      - run: python pipeline/update_all.py
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "chore: update real market data draft"
+          title: "[Quant Desk] Bản nháp số liệu thật & nhận định chờ duyệt"
+          body: "Kiểm tra số liệu thật vừa kéo về, sửa nhận định cá nhân và bấm Merge."
+          branch: draft/quant-update
+          delete-branch: true
