@@ -1,25 +1,30 @@
 {
-  "updatedAt": "2026-12-15 22:30",
+  "updatedAt": "2026-12-16 05:30",
   "readingTime": "2 phút đọc",
-  "headline": "Chuyển động Đêm: S&P 500 (-1.15%), US10Y (4.86%) & Kịch bản VN-Index Sáng Mai",
+  "headline": "Cú Hích Thuế Quan: Mỹ Hạ Thuế Hàng Việt Từ 35% Xuống 20% – Bước Ngoặt Cho Nhóm Xuất Khẩu & KCN",
   "marketMetrics": {
     "sp500": { "name": "S&P 500", "price": 6984.58, "change": -81.25, "pctChange": -1.15 },
-    "nasdaq": { "name": "Nasdaq", "price": 23308.75, "change": -278.4, "pctChange": -1.18 },
+    "nasdaq": { "name": "Nasdaq", "price": 23308.75, "change": -278.40, "pctChange": -1.18 },
     "us10y": { "name": "US10Y (%)", "price": 4.86, "change": 0.05, "pctChange": 1.04 },
     "dxy": { "name": "DXY", "price": 107.85, "change": 0.32, "pctChange": 0.30 },
     "brent": { "name": "Dầu Brent", "price": 84.95, "change": 0.45, "pctChange": 0.53 }
   },
   "rawHeadlines": [
     {
-      "title": "Tech and bank stocks lead Wall Street lower as Treasury yields stay elevated near 4.86%",
-      "source": "Reuters",
+      "title": "Thỏa thuận thương mại song phương Việt - Mỹ: Mức thuế đối ứng giảm mạnh từ 35% về 20% gắn với cam kết đầu tư chiến lược",
+      "source": "Macro Research Desk",
+      "url": "https://vnexpress.net"
+    },
+    {
+      "title": "US Treasury yields hold near 4.86% as markets digest tariff negotiations and Fed rate outlook",
+      "source": "Global Markets",
       "url": "https://reuters.com"
     }
   ],
   "articleSections": {
-    "globalPulse": "Phố Wall chịu áp lực điều chỉnh trên diện rộng (S&P 500 -1.15%, Nasdaq -1.18%) khi dòng tiền chốt lời nhóm bán dẫn và ngân hàng. Dầu Brent giữ sắc xanh nhẹ quanh 84.95 USD/thùng.",
-    "vietnamImpact": "Lợi suất US10Y neo cao ở 4.86% cùng DXY quanh 107.85 tiếp tục tạo áp lực nhẹ lên khối ngoại. Nhóm vốn hóa lớn VN30 có thể rung lắc đầu phiên sáng.",
-    "quantModelCheck": "Biến động tỷ giá và DXY nửa đầu tháng 12 vẫn nằm trong vùng kiểm soát của kịch bản cơ sở (chưa chạm ngưỡng sốc 1.5σ).",
-    "analystActionPlan": "VN-Index có thể mở cửa giảm nhẹ theo quán tính quốc tế; ưu tiên quan sát lực cầu tại vùng hỗ trợ đầu tháng, hạn chế mua đuổi giá xanh đầu phiên."
+    "globalPulse": "Trên thị trường quốc tế, lợi suất US10Y vẫn neo cao quanh 4.86% và DXY giữ vùng 107.85. Tuy nhiên, tâm điểm lớn nhất đối với khu vực là bước đột phá trong đàm phán thương mại Việt – Mỹ khi mức thuế áp lên hàng hóa Việt Nam được điều chỉnh giảm mạnh từ 35% xuống còn 20% sau các thỏa thuận hợp tác đầu tư lớn.",
+    "vietnamImpact": "Việc giảm 15 điểm phần trăm thuế suất cởi bỏ hoàn toàn nút thắt rủi ro lớn nhất đè nặng lên định giá thị trường suốt thời gian qua. Biên lợi nhuận kỳ vọng và đơn hàng của nhóm Xuất khẩu (Dệt may, Thủy sản, Gỗ) cùng dòng vốn FDI vào Bất động sản Khu công nghiệp, Cảng biển sẽ được định giá lại (Re-rating) tích cực ngay trong phiên sáng nay.",
+    "quantModelCheck": "Cú hích giảm thuế đóng vai trò như một 'Positive Macro Shock' giúp triệt tiêu áp lực từ tỷ giá và lợi suất Mỹ cao, củng cố xác suất VN-Index bứt phá khỏi vùng tích lũy 1,659 điểm để hướng lên mục tiêu 1,695 điểm của mô hình tháng.",
+    "analystActionPlan": "Thị trường có cơ sở mở cửa tích cực bất chấp nhịp điều chỉnh nhẹ của Phố Wall. Dòng tiền thông minh sẽ ưu tiên luân chuyển vào nhóm Khu công nghiệp, Cảng biển và Xuất khẩu chủ lực; nhà đầu tư có thể gia tăng tỷ trọng ở các nhịp rung lắc đầu phiên thay vì đứng ngoài quan sát."
   }
 }
