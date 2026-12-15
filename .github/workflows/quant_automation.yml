@@ -1,12 +1,17 @@
 name: Quant Research Desk Automation
+
 on:
   schedule:
+    # 1. Tổng kết phiên VN: 15:30 giờ VN (08:30 UTC) từ Thứ 2 đến Thứ 6
     - cron: '30 8 * * 1-5'
-    - cron: '30 15 * * 1-5'
+    # 2. Bản tin sáng Quốc tế (sau khi Phố Wall đóng cửa): 05:30 sáng giờ VN (22:30 UTC)
+    - cron: '30 22 * * 1-5'
   workflow_dispatch:
+
 permissions:
   contents: write
   pull-requests: write
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
@@ -19,8 +24,8 @@ jobs:
       - run: python pipeline/update_all.py
       - uses: peter-evans/create-pull-request@v6
         with:
-          commit-message: "chore: update real market data draft"
-          title: "[Quant Desk] Bản nháp số liệu thật & nhận định chờ duyệt"
-          body: "Kiểm tra số liệu thật vừa kéo về, sửa nhận định cá nhân và bấm Merge."
+          commit-message: "chore: update morning global brief & market data"
+          title: "[Morning Brief 05:30] Bản nháp số liệu Phố Wall & Kịch bản phiên sáng"
+          body: "Số liệu đóng cửa chính thức của Phố Wall đã được cập nhật. Kiểm tra, chỉnh sửa nhận định và bấm Merge trước 09:00 sáng."
           branch: draft/quant-update
           delete-branch: true
