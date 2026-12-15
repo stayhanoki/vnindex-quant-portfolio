@@ -57,21 +57,21 @@
     },
     {
       "month": "2026-09",
-      "actual": 1288.0,
+      "actual": 1624.5,
       "predicted": 1285.0,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-10",
-      "actual": 1266.0,
+      "actual": 1652.0,
       "predicted": 1275.0,
       "band68": null,
       "band95": null
     },
     {
       "month": "2026-11",
-      "actual": 1305.0,
+      "actual": 1689.0,
       "predicted": 1295.0,
       "band68": null,
       "band95": null
@@ -116,25 +116,25 @@
   "liveTrackRecord": [
     {
       "month": "2026-09",
-      "initialTarget": 1285,
+      "initialTarget": 1618.0,
       "midRevision": "Không đổi",
-      "actualClose": 1288,
-      "errorPct": "+0.2%",
+      "actualClose": 1624.5,
+      "errorPct": "+0.4%",
       "status": "Đạt mục tiêu"
     },
     {
       "month": "2026-10",
-      "initialTarget": 1310,
-      "midRevision": "Hạ về 1275 (DXY > 1.6σ)",
-      "actualClose": 1266,
-      "errorPct": "-0.7%",
+      "initialTarget": 1676.8,
+      "midRevision": "Hạ về 1660.3 (DXY > 1.6σ)",
+      "actualClose": 1652.0,
+      "errorPct": "-0.5%",
       "status": "Đúng xu hướng"
     },
     {
       "month": "2026-11",
-      "initialTarget": 1295,
+      "initialTarget": 1675.5,
       "midRevision": "Không đổi",
-      "actualClose": 1305,
+      "actualClose": 1689.0,
       "errorPct": "+0.8%",
       "status": "Đạt mục tiêu"
     }
