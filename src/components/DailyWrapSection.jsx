@@ -1,3 +1,4 @@
+import { renderHighlightedText } from '../utils/highlightText';
 import React, { useState } from 'react';
 import { CalendarCheck, Activity, ArrowUpRight, ArrowDownRight, History } from 'lucide-react';
 import wrapsData from '../data/dailyWraps.json';
@@ -57,11 +58,11 @@ export default function DailyWrapSection() {
         <div className="lg:col-span-7 flex flex-col justify-between space-y-4">
           <div className="bg-slate-950/60 border border-slate-800 p-4 rounded-xl">
             <h3 className="text-xs font-semibold uppercase text-slate-400 mb-1.5 flex items-center gap-1.5"><Activity className="w-3.5 h-3.5 text-sky-400" /><span>Diễn Biến Tự Động Hóa</span></h3>
-            <p className="text-sm text-slate-300 leading-relaxed">{activeWrap.autoSummary}</p>
+            <p className="text-sm text-slate-300 leading-relaxed">{renderHighlightedText(activeWrap.autoSummary)}</p>
           </div>
           <div className="bg-emerald-950/20 border border-emerald-500/30 p-4 rounded-xl">
             <h3 className="text-xs font-semibold uppercase text-emerald-400 mb-1">Góc Nhìn Chuyên Gia Sau Phiên (Analyst Review)</h3>
-            <p className="text-sm text-slate-100 leading-relaxed">{activeWrap.analystTakeaway.replace('[CHỜ DUYỆT]', '').trim()}</p>
+            <p className="text-sm text-slate-100 leading-relaxed">{renderHighlightedText(activeWrap.analystTakeaway.replace('[CHỜ DUYỆT]', '').trim())}</p>
           </div>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { renderHighlightedText } from '../utils/highlightText';
 import React, { useState } from 'react';
 import { Moon, Clock, Globe, TrendingUp, TrendingDown, ShieldAlert, Compass, ExternalLink, ChevronDown, ChevronUp } from 'lucide-react';
 import briefData from '../data/overnightBrief.json';
@@ -44,20 +45,20 @@ export default function OvernightBriefCard() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
           <div className="bg-slate-950/60 border border-slate-800 p-4 rounded-lg">
             <h3 className="text-xs font-semibold uppercase text-indigo-400 mb-2">1. Nhịp Đập Phố Wall</h3>
-            <p className="text-sm text-slate-300 leading-relaxed">{articleSections.globalPulse}</p>
+            <p className="text-sm text-slate-300 leading-relaxed">{renderHighlightedText(articleSections.globalPulse)}</p>
           </div>
           <div className="bg-slate-950/60 border border-slate-800 p-4 rounded-lg">
             <h3 className="text-xs font-semibold uppercase text-sky-400 mb-2">2. Tác Động VN-Index</h3>
-            <p className="text-sm text-slate-300 leading-relaxed">{articleSections.vietnamImpact}</p>
+            <p className="text-sm text-slate-300 leading-relaxed">{renderHighlightedText(articleSections.vietnamImpact)}</p>
           </div>
           <div className="bg-slate-950/60 border border-slate-800 p-4 rounded-lg">
             <h3 className="text-xs font-semibold uppercase text-emerald-400 mb-2 flex items-center gap-1"><ShieldAlert className="w-3.5 h-3.5" /> 3. Đối Chiếu Mô Hình Tháng</h3>
-            <p className="text-sm text-slate-300 leading-relaxed">{articleSections.quantModelCheck}</p>
+            <p className="text-sm text-slate-300 leading-relaxed">{renderHighlightedText(articleSections.quantModelCheck)}</p>
           </div>
         </div>
         <div className="bg-gradient-to-r from-indigo-950/50 to-slate-900 border-l-4 border-indigo-500 p-4 rounded-r-lg">
           <div className="flex items-center gap-1.5 text-xs font-bold uppercase text-indigo-300 mb-1"><Compass className="w-4 h-4 text-indigo-400" /><span>Kịch Bản Hành Động Phiên Sáng</span></div>
-          <p className="text-sm text-slate-100 leading-relaxed">{articleSections.analystActionPlan.replace('[CHỜ DUYỆT]', '').trim()}</p>
+          <p className="text-sm text-slate-100 leading-relaxed">{renderHighlightedText(articleSections.analystActionPlan.replace('[CHỜ DUYỆT]', '').trim())}</p>
         </div>
         {rawHeadlines?.length > 0 && (
           <div className="mt-4 pt-3 border-t border-slate-800">
