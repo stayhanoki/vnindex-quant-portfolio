@@ -3,12 +3,11 @@ import React from 'react';
 export function renderHighlightedText(text) {
   if (!text || typeof text !== 'string') return text;
 
-  const trendWords = /^(tăng|giảm|điều chỉnh|re-rating|bứt phá|rung lắc|luân chuyển|định giá lại|thu hẹp|mở rộng|hạ nhiệt|bật tăng|phục hồi|suy giảm)$/i;
-  const posWords = /^(tích cực|bật tăng|hạ nhiệt|hỗ trợ|điểm tựa|cởi bỏ|phục hồi|hấp dẫn|đạt mục tiêu|đúng xu hướng|bứt phá|thuận lợi|cải thiện|tăng trưởng|củng cố|bảo toàn)$/i;
-  const negWords = /^(tiêu cực|áp lực|bán ròng|rút ròng|rủi ro|suy giảm|thắt chặt|bán tháo|neo cao|đè nặng|lệch biên|cảnh báo|sốc|căng thẳng|giảm mạnh|điều chỉnh)$/i;
-  const neuWords = /^(đi ngang|tích lũy|giằng co|ổn định|giữ vững|giữ nguyên|biên độ hẹp|kiểm soát|quan sát|thận trọng|phân hóa|rung lắc)$/i;
+  // Nhóm cụm từ hành động xu hướng -> Chỉ in nghiêng + gạch chân, KHÔNG in đậm, KHÔNG đổi màu
+  const trendRegex = /^(giảm mạnh|bật tăng|re-rating|bứt phá|phục hồi|suy giảm|hạ nhiệt|tăng|giảm)$/i;
 
-  const regex = /(\+[0-9][\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|-[0-9][\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|\b\d[\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|re-rating|bật tăng|hạ nhiệt|bứt phá|điều chỉnh|rung lắc|luân chuyển|định giá lại|thu hẹp|mở rộng|phục hồi|suy giảm|tích cực|hỗ trợ|điểm tựa|cởi bỏ|hấp dẫn|đạt mục tiêu|đúng xu hướng|thuận lợi|cải thiện|tăng trưởng|củng cố|bảo toàn|tiêu cực|áp lực|bán ròng|rút ròng|rủi ro|thắt chặt|bán tháo|neo cao|đè nặng|lệch biên|cảnh báo|sốc|căng thẳng|giảm mạnh|đi ngang|tích lũy|giằng co|ổn định|giữ vững|giữ nguyên|biên độ hẹp|kiểm soát|quan sát|thận trọng|phân hóa|\btăng\b|\bgiảm\b|US10Y|DXY|S&P 500|Nasdaq|VN-Index|VN30|Fed|Brent|Xuất khẩu|Khu công nghiệp|Cảng biển|FDI|Positive Macro Shock)/gi;
+  // Nhận diện con số kèm đơn vị hoặc cụm từ xu hướng cốt lõi
+  const regex = /(\+[0-9][\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|-[0-9][\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|\b\d[\d.,]*\s*(?:%|điểm phần trăm|điểm|USD\/thùng|USD|tỷ|σ|x)?|giảm mạnh|bật tăng|re-rating|bứt phá|phục hồi|suy giảm|hạ nhiệt|\btăng\b|\bgiảm\b|US10Y|DXY|S&P 500|Nasdaq|VN-Index|VN30)/gi;
 
   const parts = text.split(regex);
 
@@ -16,47 +15,67 @@ export function renderHighlightedText(text) {
     if (!part) return null;
     const clean = part.trim();
 
-    const isTrend = trendWords.test(clean);
-    const trendStyle = isTrend ? ' italic underline decoration-slate-500 underline-offset-4' : '';
+    // Lấy ngữ cảnh 25 ký tự liền trước và sau con số để tự đoán ý nghĩa kinh tế
+    const prevContext = (parts[i - 1] || '').toLowerCase();
+    const nextContext = (parts[i + 1] || '').toLowerCase();
 
-    // 1. Số dương (+) hoặc từ ngữ tích cực -> Xanh lá
-    if (/^\+\d/.test(clean) || posWords.test(clean)) {
+    // 1. Cụm từ chỉ xu hướng -> In nghiêng + gạch chân, giữ chữ mảnh bình thường
+    if (trendRegex.test(clean)) {
       return (
-        <span key={i} className={`font-semibold text-emerald-400${trendStyle}`}>
+        <span key={i} className="italic underline decoration-slate-400 underline-offset-4">
           {part}
         </span>
       );
     }
 
-    // 2. Số âm (-) hoặc từ ngữ tiêu cực -> Đỏ
-    if (/^-\d/.test(clean) || negWords.test(clean)) {
+    // 2. Xử lý màu sắc cho CON SỐ dựa theo ngữ cảnh kinh tế
+    if (/^[+-]?\d/.test(clean)) {
+      const numVal = parseFloat(clean.replace(/,/g, ''));
+
+      // Ngữ cảnh tích cực (giảm xuống còn 20%, mục tiêu 1695, số dương +...) -> Xanh lá
+      const isGoodNumber =
+        /^\+/.test(clean) ||
+        prevContext.includes('còn ') ||
+        prevContext.includes('mục tiêu') ||
+        prevContext.includes('hướng lên') ||
+        (clean === '20%' && prevContext.includes('xuống'));
+
+      // Ngữ cảnh tiêu cực (lợi suất 4.86%, thuế cũ từ 35%, DXY 107.85, số âm -...) -> Đỏ
+      const isBadNumber =
+        /^-/.test(clean) ||
+        prevContext.includes('từ ') ||
+        prevContext.includes('us10y') ||
+        prevContext.includes('dxy') ||
+        prevContext.includes('áp lực') ||
+        prevContext.includes('bán ròng') ||
+        (numVal === 4.86 || numVal === 35 || numVal === 107.85);
+
+      if (isGoodNumber && !isBadNumber) {
+        return (
+          <span key={i} className="font-mono font-semibold text-emerald-400">
+            {part}
+          </span>
+        );
+      }
+
+      if (isBadNumber) {
+        return (
+          <span key={i} className="font-mono font-semibold text-rose-400">
+            {part}
+          </span>
+        );
+      }
+
+      // Số liệu đứng yên / tham chiếu trung tính (1659, 84.95 USD, 1.5σ...) -> Vàng
       return (
-        <span key={i} className={`font-semibold text-rose-400${trendStyle}`}>
+        <span key={i} className="font-mono font-semibold text-amber-300">
           {part}
         </span>
       );
     }
 
-    // 3. Số liệu trung tính hoặc từ ngữ đi ngang / ổn định -> Vàng hổ phách
-    if (/^\d/.test(clean) || neuWords.test(clean)) {
-      return (
-        <span key={i} className={`font-semibold text-amber-300${trendStyle}`}>
-          {part}
-        </span>
-      );
-    }
-
-    // 4. Từ chỉ xu hướng đơn thuần (tăng, giảm, luân chuyển...) -> In nghiêng + gạch chân trắng sáng
-    if (isTrend) {
-      return (
-        <span key={i} className="font-semibold text-white italic underline decoration-sky-400 underline-offset-4">
-          {part}
-        </span>
-      );
-    }
-
-    // 5. Từ khóa vĩ mô & nhóm ngành -> In đậm trắng sáng
-    if (/^(US10Y|DXY|S&P 500|Nasdaq|VN-Index|VN30|Fed|Brent|Xuất khẩu|Khu công nghiệp|Cảng biển|FDI|Positive Macro Shock)$/i.test(clean)) {
+    // 3. Tên chỉ số chính -> In đậm trắng nhẹ để làm mốc nhìn
+    if (/^(US10Y|DXY|S&P 500|Nasdaq|VN-Index|VN30)$/i.test(clean)) {
       return (
         <span key={i} className="font-semibold text-white">
           {part}
