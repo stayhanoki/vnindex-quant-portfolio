@@ -1,30 +1,44 @@
 {
-  "updatedAt": "2026-12-16 05:30",
+  "updatedAt": "2026-12-19 01:28",
   "readingTime": "2 phút đọc",
-  "headline": "Cú Hích Thuế Quan: Mỹ Hạ Thuế Hàng Việt Từ 35% Xuống 20% – Bước Ngoặt Cho Nhóm Xuất Khẩu & KCN",
+  "headline": "Chuyển động Đêm: S&P 500 (+1.46%), US10Y (4.98%) & Kịch bản VN-Index Sáng Mai",
   "marketMetrics": {
-    "sp500": { "name": "S&P 500", "price": 6984.58, "change": -81.25, "pctChange": -1.15 },
-    "nasdaq": { "name": "Nasdaq", "price": 23308.75, "change": -278.40, "pctChange": -1.18 },
-    "us10y": { "name": "US10Y (%)", "price": 4.86, "change": 0.05, "pctChange": 1.04 },
-    "dxy": { "name": "DXY", "price": 107.85, "change": 0.32, "pctChange": 0.30 },
-    "brent": { "name": "Dầu Brent", "price": 84.95, "change": 0.45, "pctChange": 0.53 }
-  },
-  "rawHeadlines": [
-    {
-      "title": "Thỏa thuận thương mại song phương Việt - Mỹ: Mức thuế đối ứng giảm mạnh từ 35% về 20% gắn với cam kết đầu tư chiến lược",
-      "source": "Macro Research Desk",
-      "url": "https://vnexpress.net"
+    "sp500": {
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "pctChange": 1.46
     },
-    {
-      "title": "US Treasury yields hold near 4.86% as markets digest tariff negotiations and Fed rate outlook",
-      "source": "Global Markets",
-      "url": "https://reuters.com"
+    "nasdaq": {
+      "name": "Nasdaq",
+      "price": 24888.18,
+      "change": 468.0,
+      "pctChange": 1.92
+    },
+    "us10y": {
+      "name": "US10Y (%)",
+      "price": 4.98,
+      "change": 0.01,
+      "pctChange": 0.16
+    },
+    "dxy": {
+      "name": "DXY",
+      "price": 106.44,
+      "change": 0.39,
+      "pctChange": 0.37
+    },
+    "brent": {
+      "name": "Dầu Brent",
+      "price": 88.23,
+      "change": -1.43,
+      "pctChange": -1.59
     }
-  ],
+  },
+  "rawHeadlines": [],
   "articleSections": {
-    "globalPulse": "Trên thị trường quốc tế, lợi suất US10Y vẫn neo cao quanh 4.86% và DXY giữ vùng 107.85. Tuy nhiên, tâm điểm lớn nhất đối với khu vực là bước đột phá trong đàm phán thương mại Việt – Mỹ khi mức thuế áp lên hàng hóa Việt Nam được điều chỉnh giảm mạnh từ 35% xuống còn 20% sau các thỏa thuận hợp tác đầu tư lớn.",
-    "vietnamImpact": "Việc giảm 15 điểm phần trăm thuế suất cởi bỏ hoàn toàn nút thắt rủi ro lớn nhất đè nặng lên định giá thị trường suốt thời gian qua. Biên lợi nhuận kỳ vọng và đơn hàng của nhóm Xuất khẩu (Dệt may, Thủy sản, Gỗ) cùng dòng vốn FDI vào Bất động sản Khu công nghiệp, Cảng biển sẽ được định giá lại (Re-rating) tích cực ngay trong phiên sáng nay.",
-    "quantModelCheck": "Cú hích giảm thuế đóng vai trò như một 'Positive Macro Shock' giúp triệt tiêu áp lực từ tỷ giá và lợi suất Mỹ cao, củng cố xác suất VN-Index bứt phá khỏi vùng tích lũy 1,659 điểm để hướng lên mục tiêu 1,695 điểm của mô hình tháng.",
-    "analystActionPlan": "Thị trường có cơ sở mở cửa tích cực bất chấp nhịp điều chỉnh nhẹ của Phố Wall. Dòng tiền thông minh sẽ ưu tiên luân chuyển vào nhóm Khu công nghiệp, Cảng biển và Xuất khẩu chủ lực; nhà đầu tư có thể gia tăng tỷ trọng ở các nhịp rung lắc đầu phiên thay vì đứng ngoài quan sát."
+    "globalPulse": "Thị trường Mỹ đang giao dịch với S&P 500 biến động +1.46% và Nasdaq +1.92%. Dầu Brent quanh 88.23 USD/thùng (-1.59%).",
+    "vietnamImpact": "Lợi suất US10Y ở 4.98% và DXY quanh 106.44. Các thông tin đàm phán thương mại và thuế quan song phương Việt - Mỹ là tâm điểm định hướng dòng tiền nhóm xuất khẩu & KCN.",
+    "quantModelCheck": "VN-Index hiện tại ở 1659.18 điểm so với mục tiêu mô hình tháng 1695 điểm.",
+    "analystActionPlan": "[CHỜ DUYỆT] Cập nhật nhận định của bạn dựa trên diễn biến thuế quan và dòng tiền thực tế."
   }
 }
