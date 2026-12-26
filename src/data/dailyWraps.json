@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-26",
+    "vnindexClose": 1659.18,
+    "changePoints": 0.0,
+    "changePercent": 0.0,
+    "volumeRatioMA20": 92.0,
+    "usdvnd": 25420,
+    "modelComparison": {
+      "monthlyTarget": 1695,
+      "range95": [
+        1595,
+        1795
+      ],
+      "positionPercent": 32.1,
+      "distanceToTarget": 35.8
+    },
+    "autoSummary": "VN-Index chốt phiên 2026-12-26 tại 1659.18 điểm (+0.00 điểm / +0.00%). Chỉ số cách mục tiêu tháng 35.8 điểm.",
+    "analystTakeaway": "[CHỜ DUYỆT] Dòng tiền phân hóa rõ nét; giữ nguyên kịch bản theo dõi vùng hỗ trợ đầu tháng."
+  },
+  {
     "date": "2026-12-15",
     "vnindexClose": 1659.18,
     "changePoints": -4.27,
